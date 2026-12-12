@@ -1,5 +1,16 @@
 # Changelog
 
+## [4.0.1](https://github.com/nabeken/psadm/compare/v4.0.0...v4.0.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#356](https://github.com/nabeken/psadm/issues/356)) ([5b38e51](https://github.com/nabeken/psadm/commit/5b38e51a32a1fe7dd993ec1857f92ab36be48437))
+* **deps:** update aws-sdk-go-v2 monorepo ([#358](https://github.com/nabeken/psadm/issues/358)) ([65e8b4d](https://github.com/nabeken/psadm/commit/65e8b4df7951da7351a06413ccb59d2d6316595f))
+* **deps:** update aws-sdk-go-v2 monorepo ([#359](https://github.com/nabeken/psadm/issues/359)) ([4d2bb40](https://github.com/nabeken/psadm/commit/4d2bb40a0d70f4f03d1cfa0b1572da8be21ec199))
+* **deps:** update aws-sdk-go-v2 monorepo ([#363](https://github.com/nabeken/psadm/issues/363)) ([38a48bb](https://github.com/nabeken/psadm/commit/38a48bb5d5063211565caf323df7835911e3e5c6))
+* **deps:** update go to v1.27.5 ([#361](https://github.com/nabeken/psadm/issues/361)) ([7af45e1](https://github.com/nabeken/psadm/commit/7af45e1d581554c0be64080202431c98c2bde6b6))
+
 ## [4.0.0](https://github.com/nabeken/psadm/compare/v3.0.3...v4.0.0) (2026-11-24)
 
 
